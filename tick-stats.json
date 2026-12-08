@@ -1,0 +1,702 @@
+{
+  "updated_at": {
+    "utc": "2026-12-08T03:48:11Z",
+    "jst": "2026-12-08T12:48:11+09:00"
+  },
+  "month": "2026-11",
+  "source": "Exness ティック履歴（パーソナルエリア「ティック履歴」と同じ配布元 ticks.ex2archive.com の月次ZIP）",
+  "method": "スプレッド＝Ask−Bid（全ティック）。FXは pips、XAU/BTC は USD。時間帯は日本時間（UTC+9）",
+  "symbol_suffix_note": "m サフィックスの銘柄（口座タイプとの対応は未確認。一般にはスタンダード口座）",
+  "symbols": [
+    {
+      "symbol": "USDJPYm",
+      "unit": "pips",
+      "ticks": 1396455,
+      "trading_days": 26,
+      "first_tick_utc": "2026-11-01T22:05:13.293000Z",
+      "last_tick_utc": "2026-11-30T23:59:59.477000Z",
+      "mean": 1.1,
+      "median": 1.0,
+      "max": 35.0,
+      "min": 1.0,
+      "mode": 1.0,
+      "share_at_mode": 0.9627,
+      "published_spread": null,
+      "share_at_published": null,
+      "share_at_published_note": "銘柄ごとの公表スプレッドを公式で確認できていないため算出せず",
+      "hourly_jst_mean": [
+        {
+          "hour": 0,
+          "ticks": 97880,
+          "mean": 1.0
+        },
+        {
+          "hour": 1,
+          "ticks": 83078,
+          "mean": 1.003
+        },
+        {
+          "hour": 2,
+          "ticks": 62149,
+          "mean": 1.0
+        },
+        {
+          "hour": 3,
+          "ticks": 49562,
+          "mean": 1.0
+        },
+        {
+          "hour": 4,
+          "ticks": 43492,
+          "mean": 1.0
+        },
+        {
+          "hour": 5,
+          "ticks": 38543,
+          "mean": 1.0
+        },
+        {
+          "hour": 6,
+          "ticks": 22119,
+          "mean": 2.079
+        },
+        {
+          "hour": 7,
+          "ticks": 11618,
+          "mean": 8.656
+        },
+        {
+          "hour": 8,
+          "ticks": 34622,
+          "mean": 1.748
+        },
+        {
+          "hour": 9,
+          "ticks": 87015,
+          "mean": 1.0
+        },
+        {
+          "hour": 10,
+          "ticks": 84997,
+          "mean": 1.0
+        },
+        {
+          "hour": 11,
+          "ticks": 61805,
+          "mean": 1.0
+        },
+        {
+          "hour": 12,
+          "ticks": 50839,
+          "mean": 1.0
+        },
+        {
+          "hour": 13,
+          "ticks": 43957,
+          "mean": 1.001
+        },
+        {
+          "hour": 14,
+          "ticks": 51213,
+          "mean": 1.001
+        },
+        {
+          "hour": 15,
+          "ticks": 58127,
+          "mean": 1.0
+        },
+        {
+          "hour": 16,
+          "ticks": 66118,
+          "mean": 1.0
+        },
+        {
+          "hour": 17,
+          "ticks": 68937,
+          "mean": 1.0
+        },
+        {
+          "hour": 18,
+          "ticks": 61564,
+          "mean": 1.0
+        },
+        {
+          "hour": 19,
+          "ticks": 44933,
+          "mean": 1.0
+        },
+        {
+          "hour": 20,
+          "ticks": 43825,
+          "mean": 1.0
+        },
+        {
+          "hour": 21,
+          "ticks": 54246,
+          "mean": 1.0
+        },
+        {
+          "hour": 22,
+          "ticks": 82313,
+          "mean": 1.003
+        },
+        {
+          "hour": 23,
+          "ticks": 93503,
+          "mean": 1.0
+        }
+      ]
+    },
+    {
+      "symbol": "EURUSDm",
+      "unit": "pips",
+      "ticks": 1033810,
+      "trading_days": 26,
+      "first_tick_utc": "2026-11-01T22:09:08.196000Z",
+      "last_tick_utc": "2026-11-30T23:59:59.086000Z",
+      "mean": 0.856,
+      "median": 0.8,
+      "max": 16.8,
+      "min": 0.8,
+      "mode": 0.8,
+      "share_at_mode": 0.9824,
+      "published_spread": null,
+      "share_at_published": null,
+      "share_at_published_note": "銘柄ごとの公表スプレッドを公式で確認できていないため算出せず",
+      "hourly_jst_mean": [
+        {
+          "hour": 0,
+          "ticks": 86212,
+          "mean": 0.8
+        },
+        {
+          "hour": 1,
+          "ticks": 62878,
+          "mean": 0.8
+        },
+        {
+          "hour": 2,
+          "ticks": 45111,
+          "mean": 0.8
+        },
+        {
+          "hour": 3,
+          "ticks": 33234,
+          "mean": 0.8
+        },
+        {
+          "hour": 4,
+          "ticks": 28873,
+          "mean": 0.8
+        },
+        {
+          "hour": 5,
+          "ticks": 24480,
+          "mean": 0.8
+        },
+        {
+          "hour": 6,
+          "ticks": 17239,
+          "mean": 0.869
+        },
+        {
+          "hour": 7,
+          "ticks": 15161,
+          "mean": 4.39
+        },
+        {
+          "hour": 8,
+          "ticks": 18638,
+          "mean": 0.842
+        },
+        {
+          "hour": 9,
+          "ticks": 34678,
+          "mean": 0.8
+        },
+        {
+          "hour": 10,
+          "ticks": 43452,
+          "mean": 0.8
+        },
+        {
+          "hour": 11,
+          "ticks": 35553,
+          "mean": 0.8
+        },
+        {
+          "hour": 12,
+          "ticks": 28533,
+          "mean": 0.8
+        },
+        {
+          "hour": 13,
+          "ticks": 22522,
+          "mean": 0.8
+        },
+        {
+          "hour": 14,
+          "ticks": 26736,
+          "mean": 0.8
+        },
+        {
+          "hour": 15,
+          "ticks": 32258,
+          "mean": 0.8
+        },
+        {
+          "hour": 16,
+          "ticks": 49750,
+          "mean": 0.8
+        },
+        {
+          "hour": 17,
+          "ticks": 62796,
+          "mean": 0.8
+        },
+        {
+          "hour": 18,
+          "ticks": 57980,
+          "mean": 0.8
+        },
+        {
+          "hour": 19,
+          "ticks": 46603,
+          "mean": 0.8
+        },
+        {
+          "hour": 20,
+          "ticks": 39954,
+          "mean": 0.8
+        },
+        {
+          "hour": 21,
+          "ticks": 52635,
+          "mean": 0.8
+        },
+        {
+          "hour": 22,
+          "ticks": 84736,
+          "mean": 0.817
+        },
+        {
+          "hour": 23,
+          "ticks": 83798,
+          "mean": 0.8
+        }
+      ]
+    },
+    {
+      "symbol": "GBPJPYm",
+      "unit": "pips",
+      "ticks": 1464301,
+      "trading_days": 26,
+      "first_tick_utc": "2026-11-01T22:05:33.202000Z",
+      "last_tick_utc": "2026-11-30T23:59:59.620000Z",
+      "mean": 2.516,
+      "median": 2.0,
+      "max": 30.4,
+      "min": 2.0,
+      "mode": 2.0,
+      "share_at_mode": 0.8998,
+      "published_spread": null,
+      "share_at_published": null,
+      "share_at_published_note": "銘柄ごとの公表スプレッドを公式で確認できていないため算出せず",
+      "hourly_jst_mean": [
+        {
+          "hour": 0,
+          "ticks": 97850,
+          "mean": 2.003
+        },
+        {
+          "hour": 1,
+          "ticks": 82353,
+          "mean": 2.007
+        },
+        {
+          "hour": 2,
+          "ticks": 65436,
+          "mean": 2.001
+        },
+        {
+          "hour": 3,
+          "ticks": 53398,
+          "mean": 2.001
+        },
+        {
+          "hour": 4,
+          "ticks": 47853,
+          "mean": 2.0
+        },
+        {
+          "hour": 5,
+          "ticks": 42935,
+          "mean": 2.64
+        },
+        {
+          "hour": 6,
+          "ticks": 25355,
+          "mean": 6.659
+        },
+        {
+          "hour": 7,
+          "ticks": 25637,
+          "mean": 21.223
+        },
+        {
+          "hour": 8,
+          "ticks": 35269,
+          "mean": 5.157
+        },
+        {
+          "hour": 9,
+          "ticks": 68705,
+          "mean": 2.01
+        },
+        {
+          "hour": 10,
+          "ticks": 68725,
+          "mean": 2.01
+        },
+        {
+          "hour": 11,
+          "ticks": 57173,
+          "mean": 2.004
+        },
+        {
+          "hour": 12,
+          "ticks": 49439,
+          "mean": 2.004
+        },
+        {
+          "hour": 13,
+          "ticks": 42658,
+          "mean": 2.003
+        },
+        {
+          "hour": 14,
+          "ticks": 49942,
+          "mean": 2.003
+        },
+        {
+          "hour": 15,
+          "ticks": 56729,
+          "mean": 2.004
+        },
+        {
+          "hour": 16,
+          "ticks": 72142,
+          "mean": 2.004
+        },
+        {
+          "hour": 17,
+          "ticks": 82845,
+          "mean": 2.003
+        },
+        {
+          "hour": 18,
+          "ticks": 75732,
+          "mean": 2.003
+        },
+        {
+          "hour": 19,
+          "ticks": 63936,
+          "mean": 2.002
+        },
+        {
+          "hour": 20,
+          "ticks": 59389,
+          "mean": 2.001
+        },
+        {
+          "hour": 21,
+          "ticks": 67333,
+          "mean": 2.003
+        },
+        {
+          "hour": 22,
+          "ticks": 82409,
+          "mean": 2.014
+        },
+        {
+          "hour": 23,
+          "ticks": 91058,
+          "mean": 2.003
+        }
+      ]
+    },
+    {
+      "symbol": "XAUUSDm",
+      "unit": "USD",
+      "ticks": 8400900,
+      "trading_days": 26,
+      "first_tick_utc": "2026-11-01T23:01:30.160000Z",
+      "last_tick_utc": "2026-11-30T23:59:59.998000Z",
+      "mean": 0.232,
+      "median": 0.24,
+      "max": 0.68,
+      "min": 0.199,
+      "mode": 0.24,
+      "share_at_mode": 0.7155,
+      "published_spread": null,
+      "share_at_published": null,
+      "share_at_published_note": "銘柄ごとの公表スプレッドを公式で確認できていないため算出せず",
+      "hourly_jst_mean": [
+        {
+          "hour": 0,
+          "ticks": 618391,
+          "mean": 0.231
+        },
+        {
+          "hour": 1,
+          "ticks": 429710,
+          "mean": 0.232
+        },
+        {
+          "hour": 2,
+          "ticks": 350957,
+          "mean": 0.231
+        },
+        {
+          "hour": 3,
+          "ticks": 294428,
+          "mean": 0.232
+        },
+        {
+          "hour": 4,
+          "ticks": 274891,
+          "mean": 0.234
+        },
+        {
+          "hour": 5,
+          "ticks": 284103,
+          "mean": 0.235
+        },
+        {
+          "hour": 6,
+          "ticks": 165138,
+          "mean": 0.236
+        },
+        {
+          "hour": 8,
+          "ticks": 201280,
+          "mean": 0.235
+        },
+        {
+          "hour": 9,
+          "ticks": 335771,
+          "mean": 0.234
+        },
+        {
+          "hour": 10,
+          "ticks": 802960,
+          "mean": 0.234
+        },
+        {
+          "hour": 11,
+          "ticks": 511992,
+          "mean": 0.23
+        },
+        {
+          "hour": 12,
+          "ticks": 348237,
+          "mean": 0.232
+        },
+        {
+          "hour": 13,
+          "ticks": 213855,
+          "mean": 0.232
+        },
+        {
+          "hour": 14,
+          "ticks": 443108,
+          "mean": 0.231
+        },
+        {
+          "hour": 15,
+          "ticks": 379314,
+          "mean": 0.23
+        },
+        {
+          "hour": 16,
+          "ticks": 267939,
+          "mean": 0.232
+        },
+        {
+          "hour": 17,
+          "ticks": 294483,
+          "mean": 0.231
+        },
+        {
+          "hour": 18,
+          "ticks": 261778,
+          "mean": 0.233
+        },
+        {
+          "hour": 19,
+          "ticks": 210922,
+          "mean": 0.231
+        },
+        {
+          "hour": 20,
+          "ticks": 199589,
+          "mean": 0.23
+        },
+        {
+          "hour": 21,
+          "ticks": 265985,
+          "mean": 0.231
+        },
+        {
+          "hour": 22,
+          "ticks": 587378,
+          "mean": 0.233
+        },
+        {
+          "hour": 23,
+          "ticks": 658691,
+          "mean": 0.232
+        }
+      ]
+    },
+    {
+      "symbol": "BTCUSDm",
+      "unit": "USD",
+      "ticks": 5369798,
+      "trading_days": 30,
+      "first_tick_utc": "2026-11-01T00:00:00.883000Z",
+      "last_tick_utc": "2026-11-30T23:59:59.941000Z",
+      "mean": 6.4,
+      "median": 6.4,
+      "max": 6.4,
+      "min": 6.4,
+      "mode": 6.4,
+      "share_at_mode": 1.0,
+      "published_spread": null,
+      "share_at_published": null,
+      "share_at_published_note": "銘柄ごとの公表スプレッドを公式で確認できていないため算出せず",
+      "hourly_jst_mean": [
+        {
+          "hour": 0,
+          "ticks": 421768,
+          "mean": 6.4
+        },
+        {
+          "hour": 1,
+          "ticks": 307101,
+          "mean": 6.4
+        },
+        {
+          "hour": 2,
+          "ticks": 248669,
+          "mean": 6.4
+        },
+        {
+          "hour": 3,
+          "ticks": 201307,
+          "mean": 6.4
+        },
+        {
+          "hour": 4,
+          "ticks": 189669,
+          "mean": 6.4
+        },
+        {
+          "hour": 5,
+          "ticks": 194571,
+          "mean": 6.4
+        },
+        {
+          "hour": 6,
+          "ticks": 200124,
+          "mean": 6.4
+        },
+        {
+          "hour": 7,
+          "ticks": 174543,
+          "mean": 6.4
+        },
+        {
+          "hour": 8,
+          "ticks": 197073,
+          "mean": 6.4
+        },
+        {
+          "hour": 9,
+          "ticks": 186721,
+          "mean": 6.4
+        },
+        {
+          "hour": 10,
+          "ticks": 219070,
+          "mean": 6.4
+        },
+        {
+          "hour": 11,
+          "ticks": 236132,
+          "mean": 6.4
+        },
+        {
+          "hour": 12,
+          "ticks": 246705,
+          "mean": 6.4
+        },
+        {
+          "hour": 13,
+          "ticks": 199068,
+          "mean": 6.4
+        },
+        {
+          "hour": 14,
+          "ticks": 186029,
+          "mean": 6.4
+        },
+        {
+          "hour": 15,
+          "ticks": 196738,
+          "mean": 6.4
+        },
+        {
+          "hour": 16,
+          "ticks": 185628,
+          "mean": 6.4
+        },
+        {
+          "hour": 17,
+          "ticks": 193453,
+          "mean": 6.4
+        },
+        {
+          "hour": 18,
+          "ticks": 188859,
+          "mean": 6.4
+        },
+        {
+          "hour": 19,
+          "ticks": 163127,
+          "mean": 6.4
+        },
+        {
+          "hour": 20,
+          "ticks": 163270,
+          "mean": 6.4
+        },
+        {
+          "hour": 21,
+          "ticks": 194925,
+          "mean": 6.4
+        },
+        {
+          "hour": 22,
+          "ticks": 270611,
+          "mean": 6.4
+        },
+        {
+          "hour": 23,
+          "ticks": 404637,
+          "mean": 6.4
+        }
+      ]
+    }
+  ]
+}
