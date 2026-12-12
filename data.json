@@ -1,7 +1,7 @@
 {
   "updated_at": {
-    "utc": "2026-12-12T05:58:31Z",
-    "jst": "2026-12-12T14:58:31+09:00"
+    "utc": "2026-12-12T22:29:58Z",
+    "jst": "2026-12-13T07:29:58+09:00"
   },
   "source": "Exness Trading API（読み取り専用キー）",
   "account_type_note": "APIキーに紐づく口座のスプレッド（口座タイプにより異なる）",
@@ -61,15 +61,15 @@
     {
       "symbol": "BTCUSD",
       "description": "Bitcoin vs US Dollar",
-      "candle_time_utc": "2026-12-12T05:57:00+00:00",
-      "bid_close": 47458.02,
-      "ask_close": 47464.42,
+      "candle_time_utc": "2026-12-12T22:29:00+00:00",
+      "bid_close": 48106.66,
+      "ask_close": 48113.06,
       "spread": 6.4,
       "spread_unit": "USD",
       "spread_points": 640,
       "point_digits": 2,
       "stale": false,
-      "fetched_at_utc": "2026-12-12T05:58:31Z"
+      "fetched_at_utc": "2026-12-12T22:29:58Z"
     }
   ],
   "errors": [
