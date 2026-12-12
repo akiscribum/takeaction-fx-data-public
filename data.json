@@ -1,7 +1,7 @@
 {
   "updated_at": {
-    "utc": "2026-12-11T10:57:31Z",
-    "jst": "2026-12-11T19:57:31+09:00"
+    "utc": "2026-12-12T05:58:31Z",
+    "jst": "2026-12-12T14:58:31+09:00"
   },
   "source": "Exness Trading API（読み取り専用キー）",
   "account_type_note": "APIキーに紐づく口座のスプレッド（口座タイプにより異なる）",
@@ -16,7 +16,7 @@
       "spread_unit": "pips",
       "spread_points": 10,
       "point_digits": 3,
-      "stale": false,
+      "stale": true,
       "fetched_at_utc": "2026-12-11T10:57:31Z"
     },
     {
@@ -29,7 +29,7 @@
       "spread_unit": "pips",
       "spread_points": 6,
       "point_digits": 5,
-      "stale": false,
+      "stale": true,
       "fetched_at_utc": "2026-12-11T10:57:31Z"
     },
     {
@@ -42,7 +42,7 @@
       "spread_unit": "pips",
       "spread_points": 20,
       "point_digits": 3,
-      "stale": false,
+      "stale": true,
       "fetched_at_utc": "2026-12-11T10:57:31Z"
     },
     {
@@ -55,23 +55,40 @@
       "spread_unit": "USD",
       "spread_points": 200,
       "point_digits": 3,
-      "stale": false,
+      "stale": true,
       "fetched_at_utc": "2026-12-11T10:57:31Z"
     },
     {
       "symbol": "BTCUSD",
       "description": "Bitcoin vs US Dollar",
-      "candle_time_utc": "2026-12-11T10:56:00+00:00",
-      "bid_close": 46860.97,
-      "ask_close": 46867.37,
+      "candle_time_utc": "2026-12-12T05:57:00+00:00",
+      "bid_close": 47458.02,
+      "ask_close": 47464.42,
       "spread": 6.4,
       "spread_unit": "USD",
       "spread_points": 640,
       "point_digits": 2,
       "stale": false,
-      "fetched_at_utc": "2026-12-11T10:57:31Z"
+      "fetched_at_utc": "2026-12-12T05:58:31Z"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "symbol": "USDJPY",
+      "error": "RuntimeError: USDJPY: 直近15分の1分足がない（休場中の可能性）"
+    },
+    {
+      "symbol": "EURUSD",
+      "error": "RuntimeError: EURUSD: 直近15分の1分足がない（休場中の可能性）"
+    },
+    {
+      "symbol": "GBPJPY",
+      "error": "RuntimeError: GBPJPY: 直近15分の1分足がない（休場中の可能性）"
+    },
+    {
+      "symbol": "XAUUSD",
+      "error": "RuntimeError: XAUUSD: 直近15分の1分足がない（休場中の可能性）"
+    }
+  ],
   "method": "スプレッド＝直近1分足の Ask終値−Bid終値（price_type=both）"
 }
