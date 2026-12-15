@@ -1,7 +1,7 @@
 {
   "updated_at": {
-    "utc": "2026-12-15T02:14:15Z",
-    "jst": "2026-12-15T11:14:15+09:00"
+    "utc": "2026-12-15T23:29:12Z",
+    "jst": "2026-12-16T08:29:12+09:00"
   },
   "source": "Exness Trading API（読み取り専用キー）",
   "account_type_note": "APIキーに紐づく口座のスプレッド（口座タイプにより異なる）",
@@ -9,67 +9,67 @@
     {
       "symbol": "USDJPY",
       "description": "US Dollar vs Japanese Yen",
-      "candle_time_utc": "2026-12-15T02:13:00+00:00",
-      "bid_close": 161.8,
-      "ask_close": 161.81,
+      "candle_time_utc": "2026-12-15T23:28:00+00:00",
+      "bid_close": 161.79,
+      "ask_close": 161.8,
       "spread": 1.0,
       "spread_unit": "pips",
       "spread_points": 10,
       "point_digits": 3,
       "stale": false,
-      "fetched_at_utc": "2026-12-15T02:14:15Z"
+      "fetched_at_utc": "2026-12-15T23:29:12Z"
     },
     {
       "symbol": "EURUSD",
       "description": "Euro vs US Dollar",
-      "candle_time_utc": "2026-12-15T02:13:00+00:00",
-      "bid_close": 1.0739,
-      "ask_close": 1.07396,
+      "candle_time_utc": "2026-12-15T23:28:00+00:00",
+      "bid_close": 1.07625,
+      "ask_close": 1.07631,
       "spread": 0.6,
       "spread_unit": "pips",
       "spread_points": 6,
       "point_digits": 5,
       "stale": false,
-      "fetched_at_utc": "2026-12-15T02:14:15Z"
+      "fetched_at_utc": "2026-12-15T23:29:12Z"
     },
     {
       "symbol": "GBPJPY",
       "description": "Great Britain Pound vs Japanese Yen",
-      "candle_time_utc": "2026-12-15T02:13:00+00:00",
-      "bid_close": 207.779,
-      "ask_close": 207.799,
-      "spread": 2.0,
+      "candle_time_utc": "2026-12-15T23:28:00+00:00",
+      "bid_close": 207.774,
+      "ask_close": 207.834,
+      "spread": 6.0,
       "spread_unit": "pips",
-      "spread_points": 20,
+      "spread_points": 60,
       "point_digits": 3,
       "stale": false,
-      "fetched_at_utc": "2026-12-15T02:14:15Z"
+      "fetched_at_utc": "2026-12-15T23:29:12Z"
     },
     {
       "symbol": "XAUUSD",
       "description": "Gold vs US Dollar",
-      "candle_time_utc": "2026-12-15T02:13:00+00:00",
-      "bid_close": 3673.205,
-      "ask_close": 3673.405,
+      "candle_time_utc": "2026-12-15T23:28:00+00:00",
+      "bid_close": 3696.273,
+      "ask_close": 3696.473,
       "spread": 0.2,
       "spread_unit": "USD",
       "spread_points": 200,
       "point_digits": 3,
       "stale": false,
-      "fetched_at_utc": "2026-12-15T02:14:15Z"
+      "fetched_at_utc": "2026-12-15T23:29:12Z"
     },
     {
       "symbol": "BTCUSD",
       "description": "Bitcoin vs US Dollar",
-      "candle_time_utc": "2026-12-15T02:13:00+00:00",
-      "bid_close": 45531.1,
-      "ask_close": 45537.5,
+      "candle_time_utc": "2026-12-15T23:28:00+00:00",
+      "bid_close": 44326.42,
+      "ask_close": 44332.82,
       "spread": 6.4,
       "spread_unit": "USD",
       "spread_points": 640,
       "point_digits": 2,
       "stale": false,
-      "fetched_at_utc": "2026-12-15T02:14:15Z"
+      "fetched_at_utc": "2026-12-15T23:29:12Z"
     }
   ],
   "errors": [],
